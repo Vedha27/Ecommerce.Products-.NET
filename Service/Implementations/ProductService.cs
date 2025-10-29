@@ -46,6 +46,7 @@ namespace Service.Implementations
                 Description = product.Description,
                 Price = product.Price,
                 StockQuantity = product.StockQuantity,
+                ImageUrl = product.ImageUrl,
                 CategoryId = category.CategoryId,
                 BrandId = brand.BrandId
             };
@@ -57,7 +58,8 @@ namespace Service.Implementations
                 ProductName = addedProduct.ProductName,
                 Description = addedProduct.Description,
                 Price = addedProduct.Price,
-                CategoryName=addedProduct.Category.CategoryName,
+                ImageUrl= addedProduct.ImageUrl,
+                CategoryName =addedProduct.Category.CategoryName,
                 BrandName=addedProduct.Brand.BrandName,
                 StockQuantity = addedProduct.StockQuantity,
                 CreatedAt = addedProduct.CreatedAt
